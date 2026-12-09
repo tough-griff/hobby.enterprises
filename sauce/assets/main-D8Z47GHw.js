@@ -1,4 +1,4 @@
-import{a as e,i as t,n,r,t as i}from"./sauceCard-BrlctonX.js";var a=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" role="group" aria-labelledby="scene-title" aria-describedby="scene-desc" class="room">
+import{a as e,i as t,n,r,t as i}from"./sauceCard-zfIIxXPY.js";var a=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" role="group" aria-labelledby="scene-title" aria-describedby="scene-desc" class="room">
   <title id="scene-title">Hobby Hot Sauce: the office</title>
   <desc id="scene-desc">A cluttered home office with wood-paneled walls and green shag carpet. A window behind the desk shows a red wacky waving inflatable tube man flailing in the yard. A standing desk holds a monitor split between a Hobbypedia page about the Hobby Party and a Hobby Games screen. Under the desk: a beige computer tower, Dirt the dog, and an open mini fridge packed with hot sauce, next to a sparking wall outlet.</desc>
 
@@ -32,6 +32,17 @@ import{a as e,i as t,n,r,t as i}from"./sauceCard-BrlctonX.js";var a=`<svg xmlns=
       <stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/>
     </radialGradient>
     <path id="flame-shape" d="M0 2 C-13 2 -15 -12 -9 -21 C-8 -14 -4 -13 -3 -18 C-4 -28 2 -36 4 -44 C6 -34 14 -28 13 -16 C16 -20 17 -12 14 -6 C12 0 7 2 0 2Z"/>
+    <radialGradient id="ig-grad" cx="0.3" cy="1.07" r="1.3">
+      <stop offset="0" stop-color="#fdf497"/>
+      <stop offset="0.05" stop-color="#fdf497"/>
+      <stop offset="0.45" stop-color="#fd5949"/>
+      <stop offset="0.6" stop-color="#d6249f"/>
+      <stop offset="0.9" stop-color="#285aeb"/>
+    </radialGradient>
+    <linearGradient id="ig-shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.22"/>
+      <stop offset="0.4" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
     <filter id="hint-glow-blur" x="-20%" y="-40%" width="140%" height="180%">
       <feGaussianBlur stdDeviation="5"/>
     </filter>
@@ -214,6 +225,26 @@ import{a as e,i as t,n,r,t as i}from"./sauceCard-BrlctonX.js";var a=`<svg xmlns=
     </g>
 
     <g id="desk-items">
+      <!-- Phone on a charging stand, its whole screen the Instagram logo. A real link (not a JS
+           hotspot) so phones hand it to the Instagram app when it is installed. -->
+      <a id="phone" class="hotspot" href="https://www.instagram.com/hobbyhotsauce/" target="_blank" rel="noopener" aria-label="Hobby Hot Sauce on Instagram">
+        <ellipse cx="42" cy="302" rx="19" ry="2.2" fill="#000" opacity="0.35"/>
+        <path d="M26 301 Q16 303 15 311" fill="none" stroke="#e9e9e9" stroke-width="1.6" stroke-linecap="round"/>
+        <polygon points="34,262 50,262 55,301 29,301" fill="#3a3a3a"/>
+        <rect x="29.5" y="247" width="25" height="51" rx="4.5" fill="#121212"/>
+        <rect x="31" y="248.5" width="22" height="48" rx="3.4" fill="url(#ig-grad)"/>
+        <rect x="39" y="250.4" width="6" height="1.8" rx="0.9" fill="#121212"/>
+        <g fill="none" stroke="#fff" stroke-width="1.7">
+          <rect x="35.5" y="266" width="13" height="13" rx="3.8"/>
+          <circle cx="42" cy="272.5" r="3.1"/>
+        </g>
+        <circle cx="45.6" cy="268.9" r="0.95" fill="#fff"/>
+        <rect x="31" y="248.5" width="22" height="48" rx="3.4" fill="url(#ig-shine)"/>
+        <rect x="26" y="293" width="32" height="8.5" rx="2" fill="#2b2b2b"/>
+        <rect x="26" y="293" width="32" height="1.6" rx="0.8" fill="#4a4a4a"/>
+        <circle cx="42" cy="297.5" r="0.9" fill="#5fd35f"/>
+        <rect class="hit" x="13" y="244" width="58" height="60" rx="6"/>
+      </a>
       <g id="keyboard">
         <ellipse cx="168" cy="311" rx="97" ry="2.5" fill="#000" opacity="0.35"/>
         <image href="./assets/keyboard-cutout.webp" x="72" y="288" width="192" height="24"/>
@@ -387,7 +418,7 @@ import{a as e,i as t,n,r,t as i}from"./sauceCard-BrlctonX.js";var a=`<svg xmlns=
   <rect id="lights-flicker" x="0" y="0" width="1440" height="900" fill="#000" opacity="0" pointer-events="none"/>
   <rect id="room-vignette-overlay" x="0" y="0" width="1440" height="900" fill="url(#room-vignette)" pointer-events="none"/>
 </svg>
-`,o={wallMobile:`wall-mobile`,wallDesktop:`wall-desktop`,sign:`sign`,outlet:`outlet`,outletSpark:`outlet-spark`,outletScorch:`outlet-scorch`,outletFire:`outlet-fire`,fireSmoke:`fire-smoke`,monitor:`monitor`,monitorWiki:`monitor-wiki`,monitorGames:`monitor-games`,gamesChili:`games-chili`,gamesPressStart:`games-press-start`,keyboard:`keyboard`,mouse:`mouse`,headphones:`headphones`,pc:`pc`,pcLed:`pc-led`,pcFloppies:`pc-floppies`,dog:`dog`,dogBody:`dog-body`,dogCalm:`dog-calm`,dogHappy:`dog-happy`,dogTail:`dog-tail`,dogHearts:`dog-hearts`,puddles:`puddles`,floorBottles:`floor-bottles`,fridge:`fridge`,fx:`fx`,hint:`hint`,hintText:`hint-text`,hintSub:`hint-sub`,shopFrame:`shop-frame`,lightsFlicker:`lights-flicker`};function s(e){let t=document.getElementById(e);if(!t)throw Error(`room.svg is missing #${e}`);return t}function c(e,t){return e+Math.random()*(t-e)}function l(e){return e[Math.floor(Math.random()*e.length)]}function u(e,t,n){let r=0,i=()=>{r=window.setTimeout(()=>{!document.hidden&&!f()&&n(),i()},c(e,t))};return i(),()=>window.clearTimeout(r)}var d=!1;window.matchMedia(`(prefers-reduced-motion: reduce)`);function f(){return d}function p(e,t,n){let r={fill:`forwards`,...n};return f()&&(r.duration=0,r.delay=0),e.animate(t,r)}function m(e){let t=()=>e.classList.toggle(`is-paused`,document.hidden);document.addEventListener(`visibilitychange`,t),t()}var h=`http://www.w3.org/2000/svg`,g=44,_=!1,v=[];function y(e){v.push(e)}function b(e,t,n,r={}){e.setAttribute(`role`,`button`),e.setAttribute(`tabindex`,`0`),e.setAttribute(`aria-label`,t),r.opensDialog&&e.setAttribute(`aria-haspopup`,`dialog`),e.classList.add(`hotspot`);let i=e.getBBox(),a=g/x(e),o=Math.max(4,(a-i.width)/2),s=Math.max(4,(a-i.height)/2),c=document.createElementNS(h,`rect`);c.setAttribute(`class`,`hit`),c.setAttribute(`x`,String(i.x-o)),c.setAttribute(`y`,String(i.y-s)),c.setAttribute(`width`,String(i.width+o*2)),c.setAttribute(`height`,String(i.height+s*2)),c.setAttribute(`rx`,`6`),e.append(c);let l=()=>{e.getAttribute(`aria-disabled`)!==`true`&&(_||(_=!0,v.forEach(e=>e())),n())};e.addEventListener(`click`,l),e.addEventListener(`keydown`,e=>{(e.key===`Enter`||e.key===` `)&&(e.preventDefault(),l())})}function x(e){let t=e.getScreenCTM();return t?Math.hypot(t.a,t.b):1}function S(e,t){e.classList.toggle(`is-gone`,t),e.setAttribute(`tabindex`,t?`-1`:`0`),e.setAttribute(`aria-hidden`,String(t)),e.setAttribute(`aria-disabled`,String(t))}var C=`http://www.w3.org/2000/svg`,w=4,T={x:66,y:530};function ee(){let e=s(o.pc),t=s(o.pcFloppies);b(e,`Beige computer tower: eject a floppy`,()=>{t.childElementCount>=w?D(e,2):E(t)}),b(s(o.keyboard),`Keyboard: type something`,()=>{p(s(o.keyboard).querySelector(`image`),[0,1.2,0,.8,0,1.4,0].map(e=>({transform:`translateY(${e}px)`})),{duration:450,fill:`none`})}),b(s(o.mouse),`Mouse: jiggle it`,()=>{D(s(o.mouse).querySelector(`image`),3)})}function te(){s(o.pcFloppies).replaceChildren()}function E(e){let t=e.childElementCount,n=document.createElementNS(C,`g`);n.setAttribute(`transform`,`translate(${T.x} ${T.y})`),n.setAttribute(`class`,`floppy`);let r=[`#1f3b73`,`#222`,`#b0302a`,`#2f6d3a`];n.innerHTML=`
+`,o={wallMobile:`wall-mobile`,wallDesktop:`wall-desktop`,sign:`sign`,outlet:`outlet`,outletSpark:`outlet-spark`,outletScorch:`outlet-scorch`,outletFire:`outlet-fire`,fireSmoke:`fire-smoke`,monitor:`monitor`,monitorWiki:`monitor-wiki`,monitorGames:`monitor-games`,gamesChili:`games-chili`,gamesPressStart:`games-press-start`,keyboard:`keyboard`,mouse:`mouse`,headphones:`headphones`,pc:`pc`,pcLed:`pc-led`,pcFloppies:`pc-floppies`,dog:`dog`,dogBody:`dog-body`,dogCalm:`dog-calm`,dogHappy:`dog-happy`,dogTail:`dog-tail`,dogHearts:`dog-hearts`,puddles:`puddles`,floorBottles:`floor-bottles`,fridge:`fridge`,fx:`fx`,hint:`hint`,hintText:`hint-text`,hintSub:`hint-sub`,shopFrame:`shop-frame`,phone:`phone`,lightsFlicker:`lights-flicker`};function s(e){let t=document.getElementById(e);if(!t)throw Error(`room.svg is missing #${e}`);return t}function c(e,t){return e+Math.random()*(t-e)}function l(e){return e[Math.floor(Math.random()*e.length)]}function u(e,t,n){let r=0,i=()=>{r=window.setTimeout(()=>{!document.hidden&&!f()&&n(),i()},c(e,t))};return i(),()=>window.clearTimeout(r)}var d=!1;window.matchMedia(`(prefers-reduced-motion: reduce)`);function f(){return d}function p(e,t,n){let r={fill:`forwards`,...n};return f()&&(r.duration=0,r.delay=0),e.animate(t,r)}function m(e){let t=()=>e.classList.toggle(`is-paused`,document.hidden);document.addEventListener(`visibilitychange`,t),t()}var h=`http://www.w3.org/2000/svg`,g=44,_=!1,v=[];function y(e){v.push(e)}function b(e,t,n,r={}){e.setAttribute(`role`,`button`),e.setAttribute(`tabindex`,`0`),e.setAttribute(`aria-label`,t),r.opensDialog&&e.setAttribute(`aria-haspopup`,`dialog`),e.classList.add(`hotspot`);let i=e.getBBox(),a=g/x(e),o=Math.max(4,(a-i.width)/2),s=Math.max(4,(a-i.height)/2),c=document.createElementNS(h,`rect`);c.setAttribute(`class`,`hit`),c.setAttribute(`x`,String(i.x-o)),c.setAttribute(`y`,String(i.y-s)),c.setAttribute(`width`,String(i.width+o*2)),c.setAttribute(`height`,String(i.height+s*2)),c.setAttribute(`rx`,`6`),e.append(c);let l=()=>{e.getAttribute(`aria-disabled`)!==`true`&&(_||(_=!0,v.forEach(e=>e())),n())};e.addEventListener(`click`,l),e.addEventListener(`keydown`,e=>{(e.key===`Enter`||e.key===` `)&&(e.preventDefault(),l())})}function x(e){let t=e.getScreenCTM();return t?Math.hypot(t.a,t.b):1}function S(e,t){e.classList.toggle(`is-gone`,t),e.setAttribute(`tabindex`,t?`-1`:`0`),e.setAttribute(`aria-hidden`,String(t)),e.setAttribute(`aria-disabled`,String(t))}var C=`http://www.w3.org/2000/svg`,w=4,T={x:66,y:530};function ee(){let e=s(o.pc),t=s(o.pcFloppies);b(e,`Beige computer tower: eject a floppy`,()=>{t.childElementCount>=w?D(e,2):E(t)}),b(s(o.keyboard),`Keyboard: type something`,()=>{p(s(o.keyboard).querySelector(`image`),[0,1.2,0,.8,0,1.4,0].map(e=>({transform:`translateY(${e}px)`})),{duration:450,fill:`none`})}),b(s(o.mouse),`Mouse: jiggle it`,()=>{D(s(o.mouse).querySelector(`image`),3)})}function te(){s(o.pcFloppies).replaceChildren()}function E(e){let t=e.childElementCount,n=document.createElementNS(C,`g`);n.setAttribute(`transform`,`translate(${T.x} ${T.y})`),n.setAttribute(`class`,`floppy`);let r=[`#1f3b73`,`#222`,`#b0302a`,`#2f6d3a`];n.innerHTML=`
     <g>
       <rect x="-20" y="-20" width="40" height="40" rx="2.5" fill="${r[t%r.length]}"/>
       <rect x="-10" y="-20" width="20" height="14" fill="#c9ccd1"/>
