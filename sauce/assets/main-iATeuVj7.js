@@ -1,6 +1,6 @@
 (function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var e=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" role="group" aria-labelledby="scene-title" aria-describedby="scene-desc" class="room">
   <title id="scene-title">Hobby Hot Sauce: the office</title>
-  <desc id="scene-desc">A cluttered home office with wood-paneled walls and green shag carpet. A standing desk holds a monitor split between a Hobbypedia page about the Hobby Party and a Hobby Games screen. Under the desk: a beige computer tower, Dirt the dog, and an open mini fridge packed with hot sauce, next to a sparking wall outlet.</desc>
+  <desc id="scene-desc">A cluttered home office with wood-paneled walls and green shag carpet. A window behind the desk shows a red wacky waving inflatable tube man flailing in the yard. A standing desk holds a monitor split between a Hobbypedia page about the Hobby Party and a Hobby Games screen. Under the desk: a beige computer tower, Dirt the dog, and an open mini fridge packed with hot sauce, next to a sparking wall outlet.</desc>
 
   <defs>
     <linearGradient id="wall-shade" x1="0" y1="0" x2="0" y2="1">
@@ -23,6 +23,19 @@
       <stop offset="0" stop-color="#ffd27a" stop-opacity="0.45"/>
       <stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="day-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fa3dd"/>
+      <stop offset="1" stop-color="#cfe3f3"/>
+    </linearGradient>
+    <clipPath id="back-window-clip"><rect x="255" y="26" width="128" height="100"/></clipPath>
+    <filter id="back-window-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+    <linearGradient id="window-trim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9e2d0"/>
+      <stop offset="0.5" stop-color="#f7f3e8"/>
+      <stop offset="1" stop-color="#e2dac6"/>
+    </linearGradient>
     <clipPath id="window-clip"><rect x="1124" y="164" width="192" height="292"/></clipPath>
   </defs>
 
@@ -43,18 +56,9 @@
     <g id="frame-deer" transform="translate(-30 0)">
       <rect x="300" y="190" width="160" height="124" rx="3" fill="#3b2410"/>
       <rect x="310" y="200" width="140" height="104" fill="#efe3c4"/>
-      <rect x="320" y="210" width="120" height="84" fill="#9fb38a"/>
-      <path d="M320 268 Q360 252 400 262 T440 258 V294 H320Z" fill="#6f8a55"/>
-      <g fill="#4a2f1a">
-        <ellipse cx="380" cy="262" rx="22" ry="10"/>
-        <rect x="362" y="266" width="4" height="20"/><rect x="370" y="268" width="4" height="18"/>
-        <rect x="388" y="268" width="4" height="18"/><rect x="395" y="266" width="4" height="20"/>
-        <path d="M396 258 L408 238 L414 240 L404 260Z"/>
-        <ellipse cx="412" cy="237" rx="7" ry="4.5"/>
-      </g>
-      <g stroke="#4a2f1a" stroke-width="2" fill="none" stroke-linecap="round">
-        <path d="M408 233 L404 222 M405 226 L399 222 M412 233 L416 221 M415 225 L421 221"/>
-      </g>
+      <!-- The owner's photo: a buck in the snow outside the cabin (art/buck-frame.jpg). -->
+      <image href="./assets/buck-frame.webp" x="320" y="210" width="120" height="84" preserveAspectRatio="xMidYMid slice"/>
+      <rect x="320" y="210" width="120" height="84" fill="none" stroke="#000" stroke-opacity="0.25"/>
       <line x1="380" y1="170" x2="306" y2="192" stroke="#222" stroke-width="1"/>
       <line x1="380" y1="170" x2="454" y2="192" stroke="#222" stroke-width="1"/>
       <circle cx="380" cy="170" r="3" fill="#888"/>
@@ -73,14 +77,13 @@
     </g>
 
     <g id="frame-fish" transform="translate(1056 284) scale(0.78) translate(-1017 -296)">
-      <rect x="950" y="250" width="134" height="92" rx="3" fill="#3b2410"/>
-      <rect x="958" y="258" width="118" height="76" fill="#d9e6ea"/>
-      <rect x="958" y="300" width="118" height="34" fill="#7fa4b3"/>
-      <path d="M980 296 Q1012 270 1046 292 L1062 280 L1060 308 L1046 298 Q1012 318 980 296Z" fill="#5d7a3a"/>
-      <circle cx="990" cy="293" r="2.4" fill="#111"/>
-      <path d="M1004 285 Q1016 276 1028 284" stroke="#3f5626" stroke-width="2" fill="none"/>
-      <line x1="1017" y1="232" x2="956" y2="252" stroke="#222" stroke-width="1"/>
-      <line x1="1017" y1="232" x2="1078" y2="252" stroke="#222" stroke-width="1"/>
+      <!-- Portrait frame for the owner's photo: a big fish on the beach (art/fish-frame.jpg). -->
+      <rect x="970" y="244" width="94" height="120" rx="3" fill="#3b2410"/>
+      <rect x="975" y="249" width="84" height="110" fill="#efe3c4"/>
+      <image href="./assets/fish-frame.webp" x="980" y="254" width="74" height="98.7" preserveAspectRatio="xMidYMid slice"/>
+      <rect x="980" y="254" width="74" height="98.7" fill="none" stroke="#000" stroke-opacity="0.25"/>
+      <line x1="1017" y1="232" x2="975" y2="246" stroke="#222" stroke-width="1"/>
+      <line x1="1017" y1="232" x2="1059" y2="246" stroke="#222" stroke-width="1"/>
       <circle cx="1017" cy="232" r="3" fill="#888"/>
     </g>
   </g>
@@ -108,6 +111,40 @@
       <path d="M200 327 C 210 380, 150 360, 160 420 C 170 470, 120 440, 140 470" stroke="#111" stroke-width="3"/>
       <path d="M260 327 C 330 340, 250 380, 300 400 S 340 380, 329 410" stroke="#333" stroke-width="3"/>
       <path d="M290 327 C 380 360, 280 420, 340 450 C 390 480, 300 520, 330 560 C 345 580, 320 590, 318 590" stroke="#e5e5e5" stroke-width="2.5"/>
+    </g>
+
+    <!-- Window behind the desk, at the right edge of most phone screens (slightly off it on narrow ones). The monitor hides its lower
+         half and the base of the Wacky Wavy Man (an animated GIF cut out of the owner's video). -->
+    <g id="back-window" aria-hidden="true" transform="translate(32 0)">
+      <!-- shadow on the wall -->
+      <rect x="246" y="12" width="154" height="134" fill="#000" opacity="0.35" filter="url(#back-window-shadow)"/>
+      <!-- casing (outer trim) -->
+      <rect x="243" y="14" width="152" height="128" fill="url(#window-trim)"/>
+      <rect x="243.5" y="14.5" width="151" height="127" fill="none" stroke="#c9c0a8" stroke-width="1"/>
+      <!-- sash frame, set back from the casing -->
+      <rect x="249" y="20" width="140" height="116" fill="#d6cdb7"/>
+      <rect x="251.5" y="22.5" width="135" height="111" fill="#fbf8f0"/>
+      <g clip-path="url(#back-window-clip)">
+        <rect x="255" y="26" width="128" height="100" fill="url(#day-sky)"/>
+        <path d="M255 92 Q264 78 275 86 Q285 72 298 82 Q309 70 322 80 Q335 68 348 79 Q360 71 371 82 Q378 76 383 80 V126 H255Z" fill="#3f6b35"/>
+        <rect x="255" y="98" width="128" height="28" fill="#6c9a45"/>
+        <image id="wacky-wavy" href="./assets/wacky-wavy.gif" x="262.5" y="28" width="113" height="86"/>
+        <!-- glass: a soft glint and a shadow from the frame along the top and left -->
+        <polygon points="255,26 285,26 255,62" fill="#fff" opacity="0.18"/>
+        <polygon points="300,26 312,26 262,126 255,126 255,116" fill="#fff" opacity="0.1"/>
+        <rect x="255" y="26" width="128" height="3" fill="#000" opacity="0.18"/>
+        <rect x="255" y="26" width="3" height="100" fill="#000" opacity="0.12"/>
+      </g>
+      <rect x="255" y="26" width="128" height="100" fill="none" stroke="#bfb59c" stroke-width="1"/>
+      <!-- sill and apron (only seen beside the monitor) -->
+      <rect x="238" y="136" width="162" height="7" rx="1" fill="#f4efe2"/>
+      <rect x="238" y="136" width="162" height="1.5" fill="#fffdf7"/>
+      <rect x="246" y="143" width="146" height="6" fill="#e2dac6"/>
+      <rect x="238" y="143" width="162" height="1.2" fill="#000" opacity="0.2"/>
+      <!-- header board with a small ledge -->
+      <rect x="237" y="6" width="164" height="10" rx="1" fill="#f8f4ea"/>
+      <rect x="237" y="6" width="164" height="2" rx="1" fill="#fffdf7"/>
+      <rect x="240" y="16" width="158" height="3" fill="#cfc6af"/>
     </g>
 
     <g id="desk-frame">
