@@ -8,7 +8,7 @@
     </div>`,document.body.append(t);let n=t.querySelector(`.overlay-body`),r=null,i=()=>t.close();return t.querySelector(`.overlay-close`).addEventListener(`click`,i),t.addEventListener(`click`,e=>{e.target===t&&i()}),t.addEventListener(`close`,()=>{(r instanceof HTMLElement||r instanceof SVGElement)&&r.focus(),r=null}),{dialog:t,body:n,open:()=>{r=document.activeElement,t.showModal(),n.scrollTop=0},close:i}}var i=new Map;function a(e){let t=i.get(e.slug);t||(t=o(e),i.set(e.slug,t)),t.open()}function o(e){let i=r({id:`sauce-${e.slug}`,title:e.name,className:`sauce`});i.dialog.style.setProperty(`--sauce`,e.color);let a=e=>!e||e===`[OWNER TO PROVIDE]`?`<span class="placeholder">${t}</span>`:e;return i.body.innerHTML=`
     <div class="sauce-card${e.label?` has-label`:``}">
       <div class="sauce-art">
-        ${e.label?`<img src="./assets/labels/${e.label}" alt="The ${e.name} label" width="900" height="675" />`:`<svg viewBox="-12 -26 24 52" width="72" height="156" aria-hidden="true">${s(e)}</svg>`}
+        ${e.label?`<img src="./sauce-assets/labels/${e.label}" alt="The ${e.name} label" width="900" height="675" />`:`<svg viewBox="-12 -26 24 52" width="72" height="156" aria-hidden="true">${s(e)}</svg>`}
       </div>
       <div class="sauce-info">
         <p class="sauce-desc">${a(e.description)}</p>
@@ -23,6 +23,6 @@
     <rect x="-3" y="-16" width="6" height="7" fill="${e.color}"/>
     <path d="M-3 -10 C -3 -7 -7.5 -6 -7.5 -2 V 20 Q -7.5 22 -5.5 22 H 5.5 Q 7.5 22 7.5 20 V -2 C 7.5 -6 3 -7 3 -10 Z" fill="${e.color}"/>
     ${e.label?`<rect x="-6.6" y="0.5" width="13.2" height="19" rx="0.8" fill="#fff"/>
-    <image href="./assets/labels/${e.slug}-front.webp" x="-6.2" y="0.9" width="12.4" height="18.2" preserveAspectRatio="xMidYMid meet"/>`:`<rect x="-6.2" y="1.5" width="12.4" height="12.5" rx="1" fill="#f5ecd6"/>
+    <image href="./sauce-assets/labels/${e.slug}-front.webp" x="-6.2" y="0.9" width="12.4" height="18.2" preserveAspectRatio="xMidYMid meet"/>`:`<rect x="-6.2" y="1.5" width="12.4" height="12.5" rx="1" fill="#f5ecd6"/>
     <text x="0" y="9.6" text-anchor="middle" font-size="${e.short.length>3?4.4:5.4}" font-weight="700" font-family="Georgia, serif" fill="${e.color}">${e.short}</text>`}
     <rect x="-5.6" y="-3" width="1.4" height="22" rx="0.7" fill="#fff" opacity="0.28"/>`}export{e as a,n as i,a as n,r,s as t};
