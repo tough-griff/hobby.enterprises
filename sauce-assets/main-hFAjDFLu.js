@@ -118,7 +118,7 @@ import{a as e,i as t,n,r,t as i}from"./sauceCard-Cm7S0jF6.js";var a=`<svg xmlns=
       <rect x="55" y="-68" width="270" height="70" rx="8" fill="#24160b" stroke="#ff8a1f" stroke-width="2"/>
       <circle cx="66" cy="-57" r="2.5" fill="#bbb"/><circle cx="314" cy="-57" r="2.5" fill="#bbb"/>
       <text x="190" y="-28" text-anchor="middle" class="sign-title">Hobby Hot Sauce</text>
-      <text x="190" y="-9" text-anchor="middle" class="sign-tagline">small batch, big mess.</text>
+      <text x="190" y="-9" text-anchor="middle" class="sign-tagline">small batch. big mess.</text>
     </g>
 
     <!-- Shop placeholder: a framed "Buy Sauce" poster with a cart, on the left wall (shop.ts). -->
